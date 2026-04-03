@@ -14,7 +14,7 @@ export default function Home() {
             </p>
             <NewsletterForm />
             <p className="text-milly-cream/50 text-sm text-center">
-              Pizza dough &amp; pizza. Coming soon.
+              Sign up. We&apos;ll tell you when it&apos;s time to eat.
             </p>
             <footer className="text-milly-cream/30 text-xs">
               &copy; 2026 Milly
